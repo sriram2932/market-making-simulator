@@ -1,0 +1,50 @@
+{
+  "calm": {
+    "name": "calm",
+    "description": "Quiet market. Small random moves, no jumps, no trend.",
+    "start_price": 100.0,
+    "steps": 1000,
+    "volatility": 0.04,
+    "drift": 0.0,
+    "jump_probability": 0.0,
+    "jump_size": 0.0,
+    "base_intensity": 0.9,
+    "decay": 30.0
+  },
+  "volatile": {
+    "name": "volatile",
+    "description": "Same quoting problem with moves more than twice as big.",
+    "start_price": 100.0,
+    "steps": 1000,
+    "volatility": 0.1,
+    "drift": 0.0,
+    "jump_probability": 0.0,
+    "jump_size": 0.0,
+    "base_intensity": 0.9,
+    "decay": 30.0
+  },
+  "trending": {
+    "name": "trending",
+    "description": "Price drifts up all session. Selling into a rise hurts.",
+    "start_price": 100.0,
+    "steps": 1000,
+    "volatility": 0.05,
+    "drift": 0.01,
+    "jump_probability": 0.0,
+    "jump_size": 0.0,
+    "base_intensity": 0.9,
+    "decay": 30.0
+  },
+  "jumpy": {
+    "name": "jumpy",
+    "description": "Informed traders hit stale quotes just before jumps.",
+    "start_price": 100.0,
+    "steps": 1000,
+    "volatility": 0.04,
+    "drift": 0.0,
+    "jump_probability": 0.01,
+    "jump_size": 0.6,
+    "base_intensity": 0.9,
+    "decay": 30.0
+  }
+}
