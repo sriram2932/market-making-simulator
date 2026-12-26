@@ -1,0 +1,17 @@
+Scenarios (all made up):
+  calm       vol 0.04/step, drift +0.000/step, jump chance 0.0%, jump size SGD 0.00
+             Quiet market. Small random moves, no jumps, no trend.
+  volatile   vol 0.10/step, drift +0.000/step, jump chance 0.0%, jump size SGD 0.00
+             Same quoting problem with moves more than twice as big.
+  trending   vol 0.05/step, drift +0.010/step, jump chance 0.0%, jump size SGD 0.00
+             Price drifts up all session. Selling into a rise hurts.
+  jumpy      vol 0.04/step, drift +0.000/step, jump chance 1.0%, jump size SGD 0.60
+             Informed traders hit stale quotes just before jumps.
+
+Strategies:
+  naive        naive, no limit, lot 2
+               Fixed half spread around the mid. No inventory view at all.
+  skewed       skewed, limit 40, lot 2
+               Fixed spread, but both quotes shift away from a growing position.
+  avellaneda   avellaneda, limit 40, lot 2
+               Avellaneda and Stoikov reservation price and spread, plus a hard limit.

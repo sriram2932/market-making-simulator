@@ -1,0 +1,15 @@
+Market making simulation: avellaneda in the calm market
+Seed 7, 1000 steps, final mid SGD 101.32
+
+Fills: 567 (284 buys, 283 sells, 0 informed), 1134 shares
+Spread capture:      SGD 36.91 (+0.0325 per share)
+Inventory mark:      -SGD 1.28
+Final PnL:           SGD 35.63 (cash -SGD 167.01, inventory +2 shares)
+Largest position:    8 shares
+Worst drawdown:      SGD 0.74
+Markout (10 steps):  +0.0041 SGD per share against the maker
+
+PnL path:         ........:::::::----====++++++****#####%%%%%%%%%@@@@@@
+Mid path:    .::::-=++**#%@@@@@@#*++-+***+++***+++*++++===-=+*###******
+
+Simulated only. Sample settings, no live prices, not financial advice.

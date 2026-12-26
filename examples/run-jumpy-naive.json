@@ -1,0 +1,21 @@
+{
+  "scenario": "jumpy",
+  "strategy": "naive",
+  "seed": 3,
+  "steps": 1000,
+  "final_mid": 102.25049078386924,
+  "cash": 1502.302880203065,
+  "inventory": -14,
+  "pnl": 70.79600922889563,
+  "spread_capture": 34.440000000001305,
+  "inventory_mark": 36.35600922889387,
+  "max_inventory": 42,
+  "max_drawdown": 20.47724961640563,
+  "markout_per_share": 0.03103798605374728,
+  "fills": 287,
+  "buys": 140,
+  "sells": 147,
+  "informed_fills": 11,
+  "volume": 574,
+  "capture_per_share": 0.060000000000002274
+}
